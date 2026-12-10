@@ -16,7 +16,7 @@ aliases:
 Mi smo QGIS korisnička grupa, posvećena promicanju geoprostorne tehnologije otvorenog koda i podršci stručnjacima.
 
 U Republici Hrvatskoj smo registrirani kao neprofina udruga:
-- Podaci iz [Registra neprofitnih organizacija RH](https://banovac.mfin.hr/rnoprt/):
+- Podaci iz [Registra neprofitnih organizacija RH](https://rno.drzavna-riznica.hr/):
   - Naziv neprofitne organizacije: QGIS zajednica u Hrvatskoj
   - Skraćeni naziv neprofitne organizacije: QGIS HR
   - Sjedište: Trg Jurja Križanića 1, Osijek
